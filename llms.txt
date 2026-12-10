@@ -16,16 +16,16 @@
 - Fiberglass, Gelcoat & Detailing: Fiberglass and gelcoat repairs, plus detailing to bring your boat back to its best.
 
 ## Pages
-- https://rgwebd.github.io/isleofpalmsfastdemo2/
-- https://rgwebd.github.io/isleofpalmsfastdemo2/services.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/about.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/contact.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/gallery.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/reviews.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/faq.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/outboard-service-repair.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/repowers-outboards.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/fuel-injector-cleaning.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/electronics-installs.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/propellers.html
-- https://rgwebd.github.io/isleofpalmsfastdemo2/fiberglass-detailing.html
+- https://rgwebd.github.io/isleofpalmsdemo2/
+- https://rgwebd.github.io/isleofpalmsdemo2/services.html
+- https://rgwebd.github.io/isleofpalmsdemo2/about.html
+- https://rgwebd.github.io/isleofpalmsdemo2/contact.html
+- https://rgwebd.github.io/isleofpalmsdemo2/gallery.html
+- https://rgwebd.github.io/isleofpalmsdemo2/reviews.html
+- https://rgwebd.github.io/isleofpalmsdemo2/faq.html
+- https://rgwebd.github.io/isleofpalmsdemo2/outboard-service-repair.html
+- https://rgwebd.github.io/isleofpalmsdemo2/repowers-outboards.html
+- https://rgwebd.github.io/isleofpalmsdemo2/fuel-injector-cleaning.html
+- https://rgwebd.github.io/isleofpalmsdemo2/electronics-installs.html
+- https://rgwebd.github.io/isleofpalmsdemo2/propellers.html
+- https://rgwebd.github.io/isleofpalmsdemo2/fiberglass-detailing.html
