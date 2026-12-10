@@ -1,0 +1,123 @@
+{
+ "p01": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "Isle of Palms Marine shop building on US Highway 17 in Green Cove Springs",
+  "src": "raw/g1.jpg"
+ },
+ "p02": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "Parts and accessories wall inside Isle of Palms Marine",
+  "src": "raw/g4.jpg"
+ },
+ "p03": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   800,
+   1080
+  ],
+  "alt": "Yamaha SHO outboard in the Isle of Palms Marine showroom",
+  "src": "raw/06.jpg"
+ },
+ "p04": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   800,
+   1080
+  ],
+  "alt": "Yamaha 60 outboard motor on a stand in the showroom",
+  "src": "raw/02.jpg"
+ },
+ "p05": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   800,
+   1536
+  ],
+  "alt": "Yamaha outboard on a red display stand by the Mercury CSI award banners",
+  "src": "raw/03.jpg"
+ },
+ "p06": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   800,
+   1080
+  ],
+  "alt": "Row of new Yamaha outboard motors",
+  "src": "raw/04.jpg"
+ },
+ "p07": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   800,
+   1080
+  ],
+  "alt": "Black Yamaha outboard in front of Mercury CSI award banners",
+  "src": "raw/09.jpg"
+ },
+ "p08": {
+  "w": 1536,
+  "h": 2048,
+  "widths": [
+   800,
+   1536
+  ],
+  "alt": "Outboard powerhead opened up for service",
+  "src": "raw/08.jpg"
+ },
+ "p09": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   800,
+   1080
+  ],
+  "alt": "Front doors of Isle of Palms Marine with store hours and CSI award decals",
+  "src": "raw/05.jpg"
+ },
+ "p10": {
+  "w": 1160,
+  "h": 670,
+  "widths": [
+   800,
+   1160
+  ],
+  "alt": "Isle of Palms Marine showroom entrance and service counter",
+  "src": "raw/g2c.jpg"
+ },
+ "p11": {
+  "w": 1160,
+  "h": 670,
+  "widths": [
+   800,
+   1160
+  ],
+  "alt": "Marine parts aisle with a boat on display",
+  "src": "raw/g3c.jpg"
+ },
+ "p12": {
+  "w": 800,
+  "h": 530,
+  "widths": [
+   800
+  ],
+  "alt": "Mercury point-of-use tool board in the service shop",
+  "src": "raw/14.jpg"
+ }
+}
