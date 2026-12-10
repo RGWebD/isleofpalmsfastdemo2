@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rgwebd.github.io/isleofpalmsdemo2/sitemap.xml
+Sitemap: https://rgwebd.github.io/isleofpalmsfastdemo2/sitemap.xml

@@ -4,7 +4,7 @@
 
 NAME   = "Isle Of Palms Marine"
 SHORT  = "Isle of Palms Marine"
-REPO   = "isleofpalmsdemo2"
+REPO   = "isleofpalmsfastdemo2"
 BASE   = f"https://rgwebd.github.io/{REPO}/"
 TYPE   = "LocalBusiness"
 TRADE  = "boat & outboard service"
